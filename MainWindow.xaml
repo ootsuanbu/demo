@@ -1,0 +1,20 @@
+﻿<Window x:Class="DemoExam.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DemoExam"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="600">
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Margin="20">
+        <Label Content="Вход в приложение" FontSize="16"/>
+        <Label Content="Логин"/>
+        <TextBox x:Name="loginInput"/>
+        <Label Content="Пароль"/>
+        <PasswordBox x:Name="passwordInput"/>
+        <Label Content="Решите капчу!"/>
+        <Canvas x:Name="DragArena" Background="#f0f0f0" Width="300" Height="300" Margin="10"/>
+        <Label x:Name="failLabel" Foreground="Red" Visibility="Collapsed"/>
+        <Button Margin="0 20 0 0" x:Name="loginButton" Content="Войти" Click="loginButton_Click"/>
+    </StackPanel>
+</Window>

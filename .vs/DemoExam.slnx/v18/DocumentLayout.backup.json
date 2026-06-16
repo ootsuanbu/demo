@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|c:\\users\\anbu7\\desktop\\demo\\testingdemo\\demoexam\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|c:\\users\\anbu7\\desktop\\demo\\testingdemo\\demoexam\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|c:\\users\\anbu7\\desktop\\demo\\testingdemo\\demoexam\\helpers\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|solutionrelative:helpers\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|c:\\users\\anbu7\\desktop\\demo\\testingdemo\\demoexam\\editwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|solutionrelative:editwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|c:\\users\\anbu7\\desktop\\demo\\testingdemo\\demoexam\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|solutionrelative:adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|c:\\users\\anbu7\\desktop\\demo\\testingdemo\\demoexam\\editwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|solutionrelative:editwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|c:\\users\\anbu7\\desktop\\demo\\testingdemo\\demoexam\\globals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|solutionrelative:globals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|c:\\users\\anbu7\\desktop\\demo\\testingdemo\\demoexam\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|solutionrelative:adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|c:\\users\\anbu7\\desktop\\demo\\testingdemo\\demoexam\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD648FC-2E23-406C-9B2A-C338DC537583}|DemoExam.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\Helpers\\DataProvider.cs",
+              "RelativeDocumentMoniker": "Helpers\\DataProvider.cs",
+              "ToolTip": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\Helpers\\DataProvider.cs",
+              "RelativeToolTip": "Helpers\\DataProvider.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA5wC4AAAC6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T02:49:25.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\EditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "EditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\EditWindow.xaml.cs",
+              "RelativeToolTip": "EditWindow.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T02:30:24.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\EditWindow.xaml",
+              "RelativeDocumentMoniker": "EditWindow.xaml",
+              "ToolTip": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\EditWindow.xaml",
+              "RelativeToolTip": "EditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T02:27:40.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AdminWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "AdminWindow.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwDYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T02:15:46.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "AdminWindow.xaml",
+              "ToolTip": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\AdminWindow.xaml",
+              "RelativeToolTip": "AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T02:13:21.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T02:12:12.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Globals.cs",
+              "DocumentMoniker": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\Globals.cs",
+              "RelativeDocumentMoniker": "Globals.cs",
+              "ToolTip": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\Globals.cs",
+              "RelativeToolTip": "Globals.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T02:02:34.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T01:52:08.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\anbu7\\Desktop\\demo\\testingDemo\\DemoExam\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAArwHEAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T01:52:07.795Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+﻿<Window x:Class="DemoExam.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DemoExam"
+        mc:Ignorable="d"
+        Title="AdminWindow" Height="450" MinHeight="300" MinWidth="400" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <WrapPanel Grid.Row="0" Margin="10">
+            <Button
+                x:Name="addUserButton"
+                Content="Добавить пользователя"
+                Click="addUserButton_Click"/>
+        </WrapPanel>
+        <ListBox
+            Grid.Row="1"
+            HorizontalContentAlignment="Stretch"
+            ItemsSource="{Binding usersList}">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Border
+                        BorderThickness="1"
+                        BorderBrush="black"
+                        CornerRadius="5">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="auto"/>
+                            </Grid.ColumnDefinitions>
+                            <StackPanel
+                                Margin="5"
+                                Grid.Column="0"
+                                Orientation="Vertical">
+                                <TextBlock Text="{Binding Name}"/>
+                                <TextBlock Text="{Binding RoleName}"/>
+                            </StackPanel>
+                            <Button
+                                Grid.Column="1"
+                                Tag="{Binding ID}"
+                                x:Name="editUserButton"
+                                Content="Редактировать пользователя"
+                                Click="editUserButton_Click"/>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </Grid>
+</Window>
